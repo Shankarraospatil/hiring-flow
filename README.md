@@ -60,11 +60,6 @@ hiring-flow/
 1. Open your **MySQL Workbench** or command-line client.
 2. Load and run the provided SQL definitions file:
    - [schema.sql](file:///c:/Users/ishwa/OneDrive/Desktop/hiring-flow/schema.sql)
-3. If database tables are already initialized, append the communication notes column using the following statement:
-   ```sql
-   USE hiring_flow_db;
-   ALTER TABLE applications ADD COLUMN message VARCHAR(500);
-   ```
 
 ---
 
